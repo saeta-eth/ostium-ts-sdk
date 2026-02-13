@@ -1,0 +1,26 @@
+{
+  "name": "ostium-ts-sdk",
+  "version": "3.0.0",
+  "description": "TypeScript SDK for the Ostium decentralized perpetuals trading platform on Arbitrum",
+  "type": "module",
+  "main": "src/index.ts",
+  "module": "src/index.ts",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "build": "tsc",
+    "test": "bun test",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "decimal.js": "^10.6.0",
+    "graphql": "^16.9.0",
+    "graphql-request": "^7.1.0",
+    "viem": "^2.21.0"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "typescript": "^5.6.0"
+  }
+}
